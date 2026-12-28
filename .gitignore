@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.env
+# JetBrains
+.idea/
+
+# tmux plugins installed by TPM
+tmux/.config/tmux/plugins/
+
+# Machine or work specific zsh settings
+zsh/.zshrc.local
